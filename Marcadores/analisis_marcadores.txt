@@ -1,0 +1,11 @@
+Indicador local de esquinas (Shi-Tomasi). NO es la calificación de Vuforia.
+La verificación de estrellas en Vuforia Target Manager queda PENDIENTE.
+
+Marcador_Viernes.png  1772x1181px  esquinas=787  celdas 4x4 con <5 esquinas=0
+    25  44  55  43 |  21  55  75  57 |  41  57  49  53 |  61  56  54  41
+Marcador_Sabado.png  1772x1181px  esquinas=776  celdas 4x4 con <5 esquinas=0
+    12  49  50  52 |  24  51  57  64 |  53  40  57  64 |  64  60  53  26
+Marcador_Lunes.png  1772x1181px  esquinas=761  celdas 4x4 con <5 esquinas=0
+    18  36  42  50 |  46  56  63  60 |  54  59  49  45 |  50  55  48  30
+Marcador_Martes.png  1772x1181px  esquinas=813  celdas 4x4 con <5 esquinas=0
+    32  59  61  49 |  25  58  67  67 |  38  54  44  57 |  70  52  52  28

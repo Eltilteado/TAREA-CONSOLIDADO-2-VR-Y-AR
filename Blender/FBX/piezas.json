@@ -1,0 +1,412 @@
+[
+  {
+    "pieza": "Anillo_Foco",
+    "descripcion": "Anillo ámbar que marca el objeto a inspeccionar",
+    "triangulos": 32,
+    "dimensiones": [
+      0.48,
+      0.0,
+      0.48
+    ]
+  },
+  {
+    "pieza": "Archivador_Alto",
+    "descripcion": "Archivador alto (Kenney bookcaseClosedDoors)",
+    "triangulos": 296,
+    "dimensiones": [
+      0.4,
+      0.85,
+      0.25
+    ]
+  },
+  {
+    "pieza": "Archivador_Bajo",
+    "descripcion": "Archivador bajo / mueble de impresora (Kenney sideTableDrawers)",
+    "triangulos": 238,
+    "dimensiones": [
+      0.534,
+      0.384,
+      0.222
+    ]
+  },
+  {
+    "pieza": "Base_Cronometro",
+    "descripcion": "Pedestal del cronómetro 3D (anclaje Cronometro_3D)",
+    "triangulos": 36,
+    "dimensiones": [
+      0.42,
+      0.33,
+      0.16
+    ]
+  },
+  {
+    "pieza": "Base_Piso",
+    "descripcion": "Base rectangular con piso de baldosas (3,2 x 2,2)",
+    "triangulos": 110,
+    "dimensiones": [
+      3.2,
+      0.06,
+      2.201
+    ]
+  },
+  {
+    "pieza": "Caja_Archivo",
+    "descripcion": "Caja de archivo (Kenney cardboardBoxClosed)",
+    "triangulos": 60,
+    "dimensiones": [
+      0.213,
+      0.281,
+      0.213
+    ]
+  },
+  {
+    "pieza": "Calendario",
+    "descripcion": "Calendario de escritorio",
+    "triangulos": 8,
+    "dimensiones": [
+      0.11,
+      0.085,
+      0.07
+    ]
+  },
+  {
+    "pieza": "Calendario_Hoja",
+    "descripcion": "Hoja del calendario: feriado en Filipinas",
+    "triangulos": 4,
+    "dimensiones": [
+      0.1,
+      0.077,
+      0.036
+    ]
+  },
+  {
+    "pieza": "Carpetas",
+    "descripcion": "Carpetas (Kenney books)",
+    "triangulos": 62,
+    "dimensiones": [
+      0.15,
+      0.104,
+      0.095
+    ]
+  },
+  {
+    "pieza": "Consola_LED",
+    "descripcion": "LED de estado de la consola",
+    "triangulos": 12,
+    "dimensiones": [
+      0.06,
+      0.012,
+      0.004
+    ]
+  },
+  {
+    "pieza": "Consola_SWIFT",
+    "descripcion": "Consola de mensajes SWIFT",
+    "triangulos": 20,
+    "dimensiones": [
+      0.11,
+      0.26,
+      0.221
+    ]
+  },
+  {
+    "pieza": "Documento_Solicitud",
+    "descripcion": "Documento de solicitud de congelamiento",
+    "triangulos": 24,
+    "dimensiones": [
+      0.1,
+      0.004,
+      0.14
+    ]
+  },
+  {
+    "pieza": "Escritorio",
+    "descripcion": "Escritorio (Kenney desk)",
+    "triangulos": 198,
+    "dimensiones": [
+      0.734,
+      0.384,
+      0.392
+    ]
+  },
+  {
+    "pieza": "Icono_Alerta",
+    "descripcion": "Icono de alerta ámbar con signo de exclamación",
+    "triangulos": 32,
+    "dimensiones": [
+      0.13,
+      0.113,
+      0.023
+    ]
+  },
+  {
+    "pieza": "Icono_OK",
+    "descripcion": "Icono verde de acción ejecutada",
+    "triangulos": 68,
+    "dimensiones": [
+      0.13,
+      0.13,
+      0.08
+    ]
+  },
+  {
+    "pieza": "Impresora",
+    "descripcion": "Impresora (CreativeTrio, CC0) sin papel de salida",
+    "triangulos": 169,
+    "dimensiones": [
+      0.264,
+      0.198,
+      0.379
+    ]
+  },
+  {
+    "pieza": "Impresora_Indicador",
+    "descripcion": "Indicador de encendido de la impresora (estado)",
+    "triangulos": 12,
+    "dimensiones": [
+      0.018,
+      0.018,
+      0.006
+    ]
+  },
+  {
+    "pieza": "Impresora_Papel",
+    "descripcion": "Papel de la bandeja de salida (estado)",
+    "triangulos": 13,
+    "dimensiones": [
+      0.215,
+      0.149,
+      0.278
+    ]
+  },
+  {
+    "pieza": "Lampara",
+    "descripcion": "Lámpara de escritorio (Kenney lampSquareTable)",
+    "triangulos": 60,
+    "dimensiones": [
+      0.12,
+      0.29,
+      0.12
+    ]
+  },
+  {
+    "pieza": "Letrero",
+    "descripcion": "Letrero azul (el texto se agrega en Unity)",
+    "triangulos": 12,
+    "dimensiones": [
+      0.62,
+      0.14,
+      0.02
+    ]
+  },
+  {
+    "pieza": "Mesa_Coordinacion",
+    "descripcion": "Mesa de coordinación (Kenney table)",
+    "triangulos": 120,
+    "dimensiones": [
+      0.841,
+      0.327,
+      0.447
+    ]
+  },
+  {
+    "pieza": "Monitor_Generico",
+    "descripcion": "Monitor genérico (Kenney computerScreen)",
+    "triangulos": 72,
+    "dimensiones": [
+      0.393,
+      0.294,
+      0.104
+    ]
+  },
+  {
+    "pieza": "Monitor_Pantalla",
+    "descripcion": "Pantalla del monitor (cambia de estado)",
+    "triangulos": 2,
+    "dimensiones": [
+      0.29,
+      0.18,
+      0.0
+    ]
+  },
+  {
+    "pieza": "Monitor_Plano",
+    "descripcion": "Monitor plano de 2016 (marco)",
+    "triangulos": 36,
+    "dimensiones": [
+      0.32,
+      0.27,
+      0.09
+    ]
+  },
+  {
+    "pieza": "Mouse",
+    "descripcion": "Mouse (Kenney computerMouse)",
+    "triangulos": 71,
+    "dimensiones": [
+      0.05,
+      0.024,
+      0.085
+    ]
+  },
+  {
+    "pieza": "Orden_Congelamiento",
+    "descripcion": "Orden de congelamiento de fondos (objeto táctil)",
+    "triangulos": 22,
+    "dimensiones": [
+      0.1,
+      0.004,
+      0.14
+    ]
+  },
+  {
+    "pieza": "Orden_Sello",
+    "descripcion": "Sello sobre la orden: ámbar (leída 9:11) / verde (confirmada)",
+    "triangulos": 2,
+    "dimensiones": [
+      0.06,
+      0.0,
+      0.035
+    ]
+  },
+  {
+    "pieza": "Panel_Plan_Tablero",
+    "descripcion": "Tablero del plan de respuesta (anclaje Panel_Plan)",
+    "triangulos": 36,
+    "dimensiones": [
+      0.62,
+      0.78,
+      0.12
+    ]
+  },
+  {
+    "pieza": "Papelera",
+    "descripcion": "Papelera (Kenney trashcan)",
+    "triangulos": 68,
+    "dimensiones": [
+      0.208,
+      0.428,
+      0.234
+    ]
+  },
+  {
+    "pieza": "Pared_Fondo",
+    "descripcion": "Pared baja del fondo",
+    "triangulos": 14,
+    "dimensiones": [
+      3.2,
+      0.55,
+      0.061
+    ]
+  },
+  {
+    "pieza": "Pared_Lateral",
+    "descripcion": "Pared baja lateral izquierda (fondo)",
+    "triangulos": 12,
+    "dimensiones": [
+      0.06,
+      0.55,
+      2.14
+    ]
+  },
+  {
+    "pieza": "Planta",
+    "descripcion": "Planta (Kenney pottedPlant)",
+    "triangulos": 60,
+    "dimensiones": [
+      0.212,
+      0.654,
+      0.241
+    ]
+  },
+  {
+    "pieza": "Reloj_Pantalla",
+    "descripcion": "Pantalla del reloj (estado)",
+    "triangulos": 2,
+    "dimensiones": [
+      0.19,
+      0.065,
+      0.0
+    ]
+  },
+  {
+    "pieza": "Reloj_Sello",
+    "descripcion": "Reloj digital / sello de hora de recepción",
+    "triangulos": 24,
+    "dimensiones": [
+      0.22,
+      0.09,
+      0.065
+    ]
+  },
+  {
+    "pieza": "Reportes_Impresos",
+    "descripcion": "Reportes de confirmación impresos y conciliados",
+    "triangulos": 74,
+    "dimensiones": [
+      0.102,
+      0.024,
+      0.14
+    ]
+  },
+  {
+    "pieza": "Sello_Goma",
+    "descripcion": "Sello de goma (Fondos retenidos)",
+    "triangulos": 88,
+    "dimensiones": [
+      0.12,
+      0.12,
+      0.07
+    ]
+  },
+  {
+    "pieza": "Sello_Marca",
+    "descripcion": "Marca verde del sello «Fondos retenidos»",
+    "triangulos": 16,
+    "dimensiones": [
+      0.36,
+      0.004,
+      0.14
+    ]
+  },
+  {
+    "pieza": "Silla",
+    "descripcion": "Silla de oficina (Kenney chairDesk)",
+    "triangulos": 588,
+    "dimensiones": [
+      0.335,
+      0.608,
+      0.314
+    ]
+  },
+  {
+    "pieza": "Teclado",
+    "descripcion": "Teclado (Kenney computerKeyboard)",
+    "triangulos": 32,
+    "dimensiones": [
+      0.282,
+      0.028,
+      0.118
+    ]
+  },
+  {
+    "pieza": "Telefono",
+    "descripcion": "Teléfono de escritorio (modelado con primitivas)",
+    "triangulos": 206,
+    "dimensiones": [
+      0.12,
+      0.065,
+      0.13
+    ]
+  },
+  {
+    "pieza": "Telefono_Luz",
+    "descripcion": "LED de llamada del teléfono (estado)",
+    "triangulos": 12,
+    "dimensiones": [
+      0.012,
+      0.006,
+      0.006
+    ]
+  }
+]

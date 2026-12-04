@@ -1,0 +1,17 @@
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+Builds/
+.utmp/
+__pycache__/
+_tmp_narracion/
+*.csproj
+*.sln*
+*.blend1
+*.48k.wav
+/BancoAndino_G7_Unity/*.log
+/BancoAndino_G7_Unity/res_*.xml
+InitTestScene*
+_Respaldo_*.zip

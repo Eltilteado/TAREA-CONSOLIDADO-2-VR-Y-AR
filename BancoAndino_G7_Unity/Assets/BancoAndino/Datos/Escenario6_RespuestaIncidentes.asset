@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe82550c6e77f414087e95f4359c4c36, type: 3}
+  m_Name: Escenario6_RespuestaIncidentes
+  m_EditorClassIdentifier: BancoAndino.Runtime::BancoAndino.EscenarioData
+  titulo: "Caso Banco Andino \xB7 Escenario 6 \xABRespuesta a incidentes\xBB"
+  grupo: "Grupo 7 \xB7 NRC 30188"
+  inicioEtiqueta: "Viernes 5 feb, 08:30 (dato de simulaci\xF3n)"
+  dias:
+  - id: Viernes
+    fecha: Viernes 5 de febrero
+    modulo: Puesto de Hugo Benavides
+    objeto: Impresora
+    evidenciaAtaque: "La impresora est\xE1 apagada junto al escritorio: indicador
+      sin luz y bandeja vac\xEDa. Hugo ve la impresora apagada y lo interpreta como
+      una aver\xEDa com\xFAn."
+    loQueOcurrio: "Se trata como una falla de hardware y nadie revisa las confirmaciones
+      SWIFT que deb\xEDan imprimirse."
+    cambioDefensa: "Se concilian los mensajes SWIFT con el registro del sistema,
+      se detectan las \xF3rdenes no autorizadas y se escala de inmediato. El congelamiento
+      se solicita el mismo viernes."
+    acciones:
+    - texto: Reiniciar la impresora y revisar el lunes
+      correcta: 0
+    - texto: Conciliar los mensajes SWIFT con el registro del sistema y escalar de
+        inmediato
+      correcta: 1
+    - texto: "Pedir un t\xE9cnico de soporte para la impresora"
+      correcta: 0
+    responsables:
+    - texto: Hugo Benavides, solo
+      correcta: 0
+    - texto: Hugo Benavides escala a Jefatura de Operaciones y al equipo de respuesta
+        (CSIRT)
+      correcta: 1
+    - texto: Proveedor externo de impresoras
+      correcta: 0
+    plazos:
+    - texto: 'Inmediato: el mismo viernes'
+      correcta: 1
+    - texto: El lunes, al volver del fin de semana
+      correcta: 0
+    - texto: "Cuando llegue el t\xE9cnico"
+      correcta: 0
+    minutosCongelamiento: 150
+    momentoCongelamiento: "Viernes 5 feb, 11:00 (dato de simulaci\xF3n)"
+    horaEsSimulacion: 1
+  - id: Sabado
+    fecha: "S\xE1bado 6 de febrero"
+    modulo: "Estaci\xF3n SWIFT"
+    objeto: Monitor SWIFT
+    evidenciaAtaque: "El monitor de la estaci\xF3n SWIFT muestra el icono de alerta
+      y el mensaje \xABA file is missing or changed\xBB."
+    loQueOcurrio: "El mensaje se toma como un problema t\xE9cnico del software y
+      no se activa la respuesta a incidentes."
+    cambioDefensa: "La estaci\xF3n se a\xEDsla, se preserva la evidencia y se activa
+      el CSIRT. Se confirma el fraude y se pide el congelamiento."
+    acciones:
+    - texto: Reinstalar el software SWIFT para quitar el mensaje
+      correcta: 0
+    - texto: "Aislar la estaci\xF3n, preservar evidencia y activar el plan de respuesta"
+      correcta: 1
+    - texto: Ignorar el aviso hasta el lunes
+      correcta: 0
+    responsables:
+    - texto: Operador de turno
+      correcta: 0
+    - texto: "CSIRT / Seguridad de la Informaci\xF3n con Jefatura de Operaciones"
+      correcta: 1
+    - texto: Mesa de ayuda de TI
+      correcta: 0
+    plazos:
+    - texto: "Inmediato: el mismo s\xE1bado"
+      correcta: 1
+    - texto: El lunes en horario de oficina
+      correcta: 0
+    - texto: "En la pr\xF3xima ventana de mantenimiento"
+      correcta: 0
+    minutosCongelamiento: 1590
+    momentoCongelamiento: "S\xE1bado 6 feb, 11:00 (dato de simulaci\xF3n)"
+    horaEsSimulacion: 1
+  - id: Lunes
+    fecha: Lunes 8 de febrero
+    modulo: "Mesa de coordinaci\xF3n"
+    objeto: "Tel\xE9fono"
+    evidenciaAtaque: El banco solicita congelar los fondos. El calendario indica
+      feriado en Filipinas.
+    loQueOcurrio: "La solicitud se env\xEDa por los canales habituales y no hay quien
+      la atienda por el feriado."
+    cambioDefensa: "La solicitud se env\xEDa desde el viernes por SWIFT y se confirma
+      por tel\xE9fono con el banco corresponsal y el banco receptor, previendo el
+      feriado."
+    acciones:
+    - texto: Enviar la solicitud por correo y esperar respuesta
+      correcta: 0
+    - texto: "Solicitar el congelamiento por SWIFT y confirmarlo por tel\xE9fono
+        con el corresponsal y el banco receptor, considerando el feriado"
+      correcta: 1
+    - texto: Esperar a que pase el feriado en Filipinas
+      correcta: 0
+    responsables:
+    - texto: Asistente administrativo
+      correcta: 0
+    - texto: "Jefatura de Operaciones con el \xE1rea Legal / Cumplimiento"
+      correcta: 1
+    - texto: "Nadie: se espera respuesta autom\xE1tica"
+      correcta: 0
+    plazos:
+    - texto: Antes del cierre, con acuse de recibo
+      correcta: 1
+    - texto: Cuando respondan
+      correcta: 0
+    - texto: "Al d\xEDa siguiente del feriado"
+      correcta: 0
+    minutosCongelamiento: 4470
+    momentoCongelamiento: "Lunes 8 feb, 11:00 (dato de simulaci\xF3n)"
+    horaEsSimulacion: 1
+  - id: Martes
+    fecha: Martes 9 de febrero
+    modulo: Puesto de seguimiento
+    objeto: Orden de congelamiento
+    evidenciaAtaque: "La pantalla de recepci\xF3n y el sello de hora muestran que
+      la orden se lee a las 9:11 a. m. El congelamiento llega tarde."
+    loQueOcurrio: "Nadie hace seguimiento a la recepci\xF3n de la orden y se pierde
+      el margen para retener los fondos."
+    cambioDefensa: "Cada orden tiene responsable y plazo. Se confirma la recepci\xF3n
+      y se registra el sello de hora; los fondos ya estaban retenidos desde el viernes."
+    acciones:
+    - texto: Dar por recibida la orden sin confirmar
+      correcta: 0
+    - texto: "Confirmar la recepci\xF3n y lectura de la orden y registrar el sello
+        de hora"
+      correcta: 1
+    - texto: Reenviar la misma orden sin llamar
+      correcta: 0
+    responsables:
+    - texto: "\xC1rea Legal / Cumplimiento con el CSIRT"
+      correcta: 1
+    - texto: Hugo Benavides, solo
+      correcta: 0
+    - texto: Sin responsable asignado
+      correcta: 0
+    plazos:
+    - texto: "Confirmaci\xF3n en menos de una hora tras el env\xEDo (dato de simulaci\xF3n)"
+      correcta: 1
+    - texto: "Al final del d\xEDa"
+      correcta: 0
+    - texto: Sin plazo definido
+      correcta: 0
+    minutosCongelamiento: 5801
+    momentoCongelamiento: Martes 9 feb, 9:11 a. m. (hora del caso)
+    horaEsSimulacion: 0
+  minutosCongelamientoAtaque: 5801
+  momentoCongelamientoAtaque: 'Martes 9 feb, 9:11 a. m. (hora del caso): la orden
+    se lee y el congelamiento llega tarde'

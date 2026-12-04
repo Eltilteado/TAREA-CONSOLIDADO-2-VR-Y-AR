@@ -1,0 +1,23 @@
+{
+    "name": "BancoAndino.Runtime",
+    "rootNamespace": "BancoAndino",
+    "references": [
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.ptc.vuforia.engine",
+            "expression": "",
+            "define": "VUFORIA_ENGINE_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}

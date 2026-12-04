@@ -1,0 +1,718 @@
+{
+ "unidades": "1 unidad = 1 unidad Unity; base 3,2 x 2,2; coordenadas Unity (x derecha, y arriba, z fondo)",
+ "anclajes": {
+  "Cronometro_3D": [
+   -0.45,
+   0.31,
+   -0.748
+  ],
+  "Panel_Plan": [
+   -0.42,
+   0.66,
+   0.886
+  ]
+ },
+ "modulos": [
+  {
+   "nombre": "Viernes",
+   "fecha": "Viernes 5 de febrero",
+   "foco": "Impresora",
+   "anillo": [
+    -1.25,
+    0.062,
+    -0.45
+   ],
+   "anillo_escala": 1.35,
+   "offset_vista": 0.0
+  },
+  {
+   "nombre": "Sabado",
+   "fecha": "Sábado 6 de febrero",
+   "foco": "Monitor_SWIFT",
+   "anillo": [
+    0.0,
+    0.062,
+    0.35
+   ],
+   "anillo_escala": 2.0,
+   "offset_vista": 4.0
+  },
+  {
+   "nombre": "Lunes",
+   "fecha": "Lunes 8 de febrero",
+   "foco": "Telefono",
+   "anillo": [
+    0.98,
+    0.062,
+    -0.4
+   ],
+   "anillo_escala": 2.1,
+   "offset_vista": 8.0
+  },
+  {
+   "nombre": "Martes",
+   "fecha": "Martes 9 de febrero",
+   "foco": "Orden_Congelamiento",
+   "anillo": [
+    1.08,
+    0.062,
+    0.62
+   ],
+   "anillo_escala": 2.0,
+   "offset_vista": 12.0
+  }
+ ],
+ "elementos": [
+  {
+   "nombre": "Base_Piso",
+   "pieza": "Base_Piso",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Pared_Fondo",
+   "pieza": "Pared_Fondo",
+   "pos": [
+    0,
+    0.06,
+    1.07
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Pared_Lateral",
+   "pieza": "Pared_Lateral",
+   "pos": [
+    -1.57,
+    0.06,
+    0.03
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Letrero_Operaciones",
+   "pieza": "Letrero",
+   "pos": [
+    -1.53,
+    0.36,
+    0.1
+   ],
+   "rotY": -90,
+   "escala": 1.0,
+   "grupo": "Mobiliario",
+   "texto": "OPERACIONES"
+  },
+  {
+   "nombre": "Letrero_SWIFT",
+   "pieza": "Letrero",
+   "pos": [
+    0.2,
+    0.62,
+    1.07
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario",
+   "texto": "SWIFT"
+  },
+  {
+   "nombre": "Letrero_Seguimiento",
+   "pieza": "Letrero",
+   "pos": [
+    1.1,
+    0.62,
+    1.07
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario",
+   "texto": "SEGUIMIENTO"
+  },
+  {
+   "nombre": "Letrero_Coordinacion",
+   "pieza": "Letrero",
+   "pos": [
+    1.0,
+    0.2,
+    -0.64
+   ],
+   "rotY": 0,
+   "escala": 0.8,
+   "grupo": "Mobiliario",
+   "texto": "COORDINACIÓN"
+  },
+  {
+   "nombre": "Archivador_Alto_1",
+   "pieza": "Archivador_Alto",
+   "pos": [
+    -1.35,
+    0.06,
+    0.88
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Archivador_Alto_2",
+   "pieza": "Archivador_Alto",
+   "pos": [
+    -0.93,
+    0.06,
+    0.88
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Escritorio_Operaciones",
+   "pieza": "Escritorio",
+   "pos": [
+    -0.95,
+    0.06,
+    0.25
+   ],
+   "rotY": 180,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Monitor_Hugo",
+   "pieza": "Monitor_Generico",
+   "pos": [
+    -0.95,
+    0.444,
+    0.33
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Teclado_Hugo",
+   "pieza": "Teclado",
+   "pos": [
+    -0.95,
+    0.444,
+    0.17
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Mouse_Hugo",
+   "pieza": "Mouse",
+   "pos": [
+    -0.75,
+    0.444,
+    0.17
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Carpetas_Hugo",
+   "pieza": "Carpetas",
+   "pos": [
+    -1.22,
+    0.444,
+    0.3
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Silla_Hugo",
+   "pieza": "Silla",
+   "pos": [
+    -0.5,
+    0.06,
+    -0.02
+   ],
+   "rotY": 200,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Papelera",
+   "pieza": "Papelera",
+   "pos": [
+    -1.45,
+    0.06,
+    0.3
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Mueble_Impresora",
+   "pieza": "Archivador_Bajo",
+   "pos": [
+    -1.25,
+    0.06,
+    -0.45
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Impresora",
+   "pieza": "Impresora",
+   "pos": [
+    -1.3,
+    0.444,
+    -0.45
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Viernes"
+  },
+  {
+   "nombre": "Impresora_Papel",
+   "pieza": "Impresora_Papel",
+   "pos": [
+    -1.3,
+    0.444,
+    -0.45
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Viernes"
+  },
+  {
+   "nombre": "Impresora_Indicador",
+   "pieza": "Impresora_Indicador",
+   "pos": [
+    -1.21,
+    0.554,
+    -0.6
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Viernes"
+  },
+  {
+   "nombre": "Reportes_Impresos",
+   "pieza": "Reportes_Impresos",
+   "pos": [
+    -1.05,
+    0.444,
+    -0.47
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Viernes"
+  },
+  {
+   "nombre": "Escritorio_SWIFT",
+   "pieza": "Escritorio",
+   "pos": [
+    0.0,
+    0.06,
+    0.35
+   ],
+   "rotY": 180,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Monitor_SWIFT",
+   "pieza": "Monitor_Plano",
+   "pos": [
+    -0.08,
+    0.444,
+    0.42
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Sabado"
+  },
+  {
+   "nombre": "Monitor_SWIFT_Pantalla",
+   "pieza": "Monitor_Pantalla",
+   "pos": [
+    -0.08,
+    0.519,
+    0.4065
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Sabado"
+  },
+  {
+   "nombre": "Icono_Alerta_SWIFT",
+   "pieza": "Icono_Alerta",
+   "pos": [
+    -0.08,
+    0.744,
+    0.42
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Sabado"
+  },
+  {
+   "nombre": "Icono_OK_SWIFT",
+   "pieza": "Icono_OK",
+   "pos": [
+    -0.08,
+    0.744,
+    0.42
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Sabado"
+  },
+  {
+   "nombre": "Consola_SWIFT",
+   "pieza": "Consola_SWIFT",
+   "pos": [
+    0.22,
+    0.444,
+    0.42
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Sabado"
+  },
+  {
+   "nombre": "Consola_LED",
+   "pieza": "Consola_LED",
+   "pos": [
+    0.22,
+    0.664,
+    0.3075
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Sabado"
+  },
+  {
+   "nombre": "Teclado_SWIFT",
+   "pieza": "Teclado",
+   "pos": [
+    -0.08,
+    0.444,
+    0.26
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Lampara_SWIFT",
+   "pieza": "Lampara",
+   "pos": [
+    -0.3,
+    0.444,
+    0.45
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Silla_SWIFT",
+   "pieza": "Silla",
+   "pos": [
+    0.38,
+    0.06,
+    0.0
+   ],
+   "rotY": 200,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Mesa_Coordinacion",
+   "pieza": "Mesa_Coordinacion",
+   "pos": [
+    1.0,
+    0.06,
+    -0.4
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Telefono",
+   "pieza": "Telefono",
+   "pos": [
+    0.74,
+    0.387,
+    -0.45
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Lunes"
+  },
+  {
+   "nombre": "Telefono_Luz",
+   "pieza": "Telefono_Luz",
+   "pos": [
+    0.785,
+    0.417,
+    -0.505
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Lunes"
+  },
+  {
+   "nombre": "Documento_Solicitud",
+   "pieza": "Documento_Solicitud",
+   "pos": [
+    0.98,
+    0.387,
+    -0.45
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Lunes"
+  },
+  {
+   "nombre": "Calendario",
+   "pieza": "Calendario",
+   "pos": [
+    1.22,
+    0.387,
+    -0.4
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Lunes"
+  },
+  {
+   "nombre": "Calendario_Hoja",
+   "pieza": "Calendario_Hoja",
+   "pos": [
+    1.22,
+    0.387,
+    -0.4185
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Lunes"
+  },
+  {
+   "nombre": "Silla_Coord_1",
+   "pieza": "Silla",
+   "pos": [
+    0.95,
+    0.06,
+    -0.04
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Escritorio_Seguimiento",
+   "pieza": "Escritorio",
+   "pos": [
+    1.1,
+    0.06,
+    0.62
+   ],
+   "rotY": 180,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Monitor_Recepcion",
+   "pieza": "Monitor_Plano",
+   "pos": [
+    1.02,
+    0.444,
+    0.7
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Martes"
+  },
+  {
+   "nombre": "Monitor_Recepcion_Pantalla",
+   "pieza": "Monitor_Pantalla",
+   "pos": [
+    1.02,
+    0.519,
+    0.6865
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Martes"
+  },
+  {
+   "nombre": "Reloj_Sello",
+   "pieza": "Reloj_Sello",
+   "pos": [
+    1.33,
+    0.444,
+    0.7
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Martes"
+  },
+  {
+   "nombre": "Reloj_Pantalla",
+   "pieza": "Reloj_Pantalla",
+   "pos": [
+    1.33,
+    0.4565,
+    0.666
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Martes"
+  },
+  {
+   "nombre": "Orden_Congelamiento",
+   "pieza": "Orden_Congelamiento",
+   "pos": [
+    0.83,
+    0.444,
+    0.55
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Interactivos",
+   "dia": "Martes"
+  },
+  {
+   "nombre": "Orden_Sello",
+   "pieza": "Orden_Sello",
+   "pos": [
+    0.83,
+    0.4495,
+    0.53
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Martes"
+  },
+  {
+   "nombre": "Silla_Seguimiento",
+   "pieza": "Silla",
+   "pos": [
+    1.5,
+    0.06,
+    0.3
+   ],
+   "rotY": 230,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Planta",
+   "pieza": "Planta",
+   "pos": [
+    1.45,
+    0.06,
+    0.95
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Caja_Archivo",
+   "pieza": "Caja_Archivo",
+   "pos": [
+    -1.42,
+    0.06,
+    -0.05
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Mobiliario"
+  },
+  {
+   "nombre": "Base_Cronometro",
+   "pieza": "Base_Cronometro",
+   "pos": [
+    -0.45,
+    0.06,
+    -0.72
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Anclajes"
+  },
+  {
+   "nombre": "Panel_Plan_Tablero",
+   "pieza": "Panel_Plan_Tablero",
+   "pos": [
+    -0.42,
+    0.06,
+    0.9
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Anclajes"
+  },
+  {
+   "nombre": "Sello_Marca",
+   "pieza": "Sello_Marca",
+   "pos": [
+    0.2,
+    0.061,
+    -0.75
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Viernes"
+  },
+  {
+   "nombre": "Sello_Goma",
+   "pieza": "Sello_Goma",
+   "pos": [
+    0.47,
+    0.06,
+    -0.72
+   ],
+   "rotY": 0,
+   "escala": 1.0,
+   "grupo": "Estados",
+   "dia": "Viernes"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "BancoAndino.Editor",
+    "rootNamespace": "BancoAndino.EditorTools",
+    "references": [
+        "BancoAndino.Runtime",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
